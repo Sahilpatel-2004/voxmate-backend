@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.tmp
+greetings/*.mp3
+!greetings/README.md
